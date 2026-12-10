@@ -27,8 +27,8 @@ How the MidMeet front end is organized. For install and run steps, see the [READ
 
 ## Fake data on and off
 
-- **On:** create `.env.local` in the project root containing `VITE_USE_MOCK=true`, then restart `npm run dev`.
-- **Off:** delete `.env.local` or set it to `false`, then restart.
+- **On:** in /src/search.js  turn const USE_MOCK = 'true', then restart `npm run dev`.
+- **Off:** in /src/search.js turn const USE_MOCK = 'false', then restart.
 - **Test the error screens:** type `nowhere`, `fail` or `empty` in an address, or type the same address twice.
 
 Sample places are fake. Never show them as real results.
